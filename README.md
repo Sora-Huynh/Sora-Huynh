@@ -27,7 +27,7 @@ ABC Challenge 2027 · team lead of 4 students · supervised by Dr. Dai Le Xuan �
 
 - Detects falls and their start and end times in continuous streams from three ultra-wideband radars.
 - Three stages: LightGBM proposals from 142 handcrafted features, 1-D CNN verification, and boundary regression.
-- Mean event F1 of 0.877 on held-out validation streams under leave-one-stream-out cross-validation.
+- Mean event F1 of 0.877 on the 5 development validation streams; thresholds tuned by leave-one-stream-out cross-validation on the 13 training streams.
 
 **[Matrix factorisation-based recommender system: comparing numerical methods](https://sora-huynh.github.io/mf-recsys/)**<br>
 Course project, Numerical Methods for Data Science · team lead of 7 students · Fall 2026 · [code](https://github.com/Sora-Huynh/mf-recsys) · [report](https://sora-huynh.github.io/mf-recsys/)
